@@ -464,6 +464,9 @@ export function renderPage(
       <body data-slug={slug} data-basepath={basePath}>
         {frame.css && <style dangerouslySetInnerHTML={{ __html: frame.css }} />}
         <div id="quartz-root" class="page" data-frame={frame.name}>
+          <a class="skip-link" href="#quartz-body">
+            Skip to content
+          </a>
           <Body {...componentData}>
             {[
               frame.render({

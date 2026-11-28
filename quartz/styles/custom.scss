@@ -279,3 +279,20 @@ html[saved-theme="dark"] .mt-weather {
     color: var(--mt-yellow);
   }
 }
+
+// Skip link: hidden until keyboard focus
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -100px;
+  z-index: 1000;
+  padding: 0.5rem 0.75rem;
+  background: var(--dark);
+  color: var(--light);
+  border-radius: 4px;
+  text-decoration: none;
+
+  &:focus {
+    top: 0.5rem;
+  }
+}
