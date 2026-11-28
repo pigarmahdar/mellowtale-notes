@@ -1,7 +1,7 @@
 #!/usr/bin/env node
-// Fetches recent SG & ID mental health / wellbeing / tech news from the curated
-// outlets in sea-mental-health-tech-digest via Google News RSS (zero external deps).
-// Preserves existing quartz/static/weather-report.json if offline or feeds fail.
+// Fetches recent SG & ID mental health / wellbeing / tech news via Google News RSS,
+// then filters locally to the curated outlets and themes from sea-mental-health-tech-digest.
+// Zero external dependencies; preserves existing JSON if offline or feeds fail.
 
 import fs from "node:fs"
 import path from "node:path"
@@ -11,38 +11,56 @@ const OUT_PATH = path.resolve("quartz/static/weather-report.json")
 const MAX_PER_REGION = 4
 const WINDOW_DAYS = 14
 
-const SG_SITES = [
-  "straitstimes.com",
-  "channelnewsasia.com",
-  "todayonline.com",
-  "mothership.sg",
-  "ricemedia.co",
-  "techinasia.com",
-  "e27.co",
-  "moh.gov.sg",
-  "imh.com.sg",
-  "msf.gov.sg",
-  "moe.gov.sg",
-  "imda.gov.sg",
-]
+// Curated outlets & institutions from sea-mental-health-tech-digest
+const TRUSTED_SOURCES = {
+  SG: [
+    /straits times/i,
+    /\bcna\b|channel news\s?asia/i,
+    /\btoday\b|todayonline/i,
+    /mothership/i,
+    /rice media/i,
+    /tech in asia/i,
+    /\be27\b/i,
+    /ministry of health|\bmoh\b/i,
+    /institute of mental health|\bimh\b/i,
+    /ministry of education|\bmoe\b/i,
+    /ministry of social|\bmsf\b/i,
+    /\bimda\b/i,
+    /mindline/i,
+    /nus|ips commons/i,
+    /business times/i,
+    /beritaharian|zaobao/i,
+  ],
+  ID: [
+    /kompas/i,
+    /antara/i,
+    /tempo/i,
+    /jakarta post/i,
+    /detik/i,
+    /kumparan/i,
+    /magdalene/i,
+    /narasi/i,
+    /katadata/i,
+    /kemkes|kemenkes/i,
+    /komdigi/i,
+    /kemenpppa/i,
+    /cnn indonesia/i,
+    /cnbc indonesia/i,
+    /tirto/i,
+    /jakarta globe/i,
+  ],
+}
 
-const ID_SITES = [
-  "kompas.com",
-  "antaranews.com",
-  "tempo.co",
-  "thejakartapost.com",
-  "detik.com",
-  "kumparan.com",
-  "magdalene.co",
-  "narasi.tv",
-  "katadata.co.id",
-  "kemkes.go.id",
-]
+// Headline must match at least one relevant theme (EN or Bahasa Indonesia)
+const TOPIC_REGEX =
+  /(mental health|kesehatan mental|kesehatan jiwa|well-?being|burnout|stress|stres|anxiety|cemas|depression|depresi|psychiatr|psikiater|psycholog|psikolog|counsell|konseling|therapy|terapi|mindline|imh|lonely|loneliness|kesepian|online safety|perlindungan anak|pola asuh|generasi sandwich|sandwich generation|psychosocial|psikososial|youth|remaja|caregiver|helper|workplace)/i
 
-function buildGoogleNewsUrl(query, sites, hl, gl, ceid, days = WINDOW_DAYS) {
-  const siteFilter = `(${sites.map((s) => `site:${s}`).join(" OR ")})`
-  const fullQuery = `(${query}) ${siteFilter} when:${days}d`
-  return `https://news.google.com/rss/search?q=${encodeURIComponent(fullQuery)}&hl=${hl}&gl=${gl}&ceid=${ceid}`
+// Exclude luxury/spa fluff and sensational suicide/self-harm headlines
+const EXCLUDE_REGEX =
+  /\b(suicide|bunuh diri|self-harm|lukai diri|hotel|resort|spa|aman group|luxury|skincare|horoscope|zodiac)\b/i
+
+function buildGoogleNewsUrl(query, hl, gl, ceid, days = WINDOW_DAYS) {
+  return `https://news.google.com/rss/search?q=${encodeURIComponent(`${query} when:${days}d`)}&hl=${hl}&gl=${gl}&ceid=${ceid}`
 }
 
 const FEEDS = [
@@ -51,32 +69,23 @@ const FEEDS = [
     hl: "en-SG",
     gl: "SG",
     ceid: "SG:en",
-    sites: SG_SITES,
-    query:
-      '"mental health" OR "youth wellbeing" OR "burnout" OR "AI therapy" OR "online safety" OR "mindline" OR "IMH" OR "social service"',
+    query: '("mental health" OR burnout OR "youth wellbeing" OR "online safety" OR mindline) Singapore',
   },
   {
     region: "ID",
     hl: "en-ID",
     gl: "ID",
     ceid: "ID:en",
-    sites: ID_SITES,
-    query:
-      '"mental health" OR "youth mental health" OR "burnout" OR "online safety" OR "telepsychiatry" OR "psychosocial"',
+    query: '("mental health" OR burnout OR psychosocial OR "online safety") Indonesia',
   },
   {
     region: "ID",
     hl: "id",
     gl: "ID",
     ceid: "ID:id",
-    sites: ID_SITES,
-    query:
-      '"kesehatan mental" OR "kesehatan jiwa" OR "stres kerja" OR "burnout" OR "perlindungan anak" OR "generasi sandwich"',
+    query: '("kesehatan mental" OR "kesehatan jiwa" OR "stres kerja" OR burnout OR "generasi sandwich")',
   },
 ]
-
-// Safe-reporting filter: keep sensational suicide/self-harm headlines out of the public sidebar ticker
-const EXCLUDE_REGEX = /\b(suicide|bunuh diri|self-harm|lukai diri)\b/i
 
 export function decodeEntities(str) {
   return str
@@ -90,17 +99,22 @@ export function decodeEntities(str) {
     .trim()
 }
 
+export function isTrustedSource(source, region) {
+  const list = TRUSTED_SOURCES[region] ?? []
+  return list.some((rx) => rx.test(source))
+}
+
 export function classifyWeather(title) {
   const t = title.toLowerCase()
   if (
-    /(launch|grant|support|free|expand|recovery|boost|hope|helpline|initiative|toolkit|care|breakthrough|luncur|dukung|layanan|gratis|perlindungan)/.test(
+    /(launch|grant|support|free|expand|recovery|boost|hope|helpline|initiative|toolkit|care|breakthrough|luncur|dukung|layanan|gratis|perlindungan|perkuat)/.test(
       t,
     )
   ) {
     return "sun"
   }
   if (
-    /(crisis|burnout|stress|stres|lonely|loneliness|depression|depresi|anxiety|cemas|toll|struggle|rise|surge|burden|strain|tekanan|phk|pinjol)/.test(
+    /(crisis|burnout|stress|stres|lonely|loneliness|kesepian|depression|depresi|anxiety|cemas|toll|struggle|rise|surge|burden|strain|tekanan|phk|pinjol)/.test(
       t,
     )
   ) {
@@ -128,13 +142,14 @@ export function parseRssItems(xml, region) {
     }
     const url = decodeEntities(rawLink)
     if (!title || !url || !/^https?:\/\//.test(url)) continue
-    if (EXCLUDE_REGEX.test(title)) continue
+    if (EXCLUDE_REGEX.test(title) || !TOPIC_REGEX.test(title)) continue
 
     const parsedDate = rawDate ? new Date(rawDate) : null
     const validDate = parsedDate && !Number.isNaN(parsedDate.getTime()) ? parsedDate : null
 
     items.push({
       region,
+      trusted: isTrustedSource(source, region),
       weather: classifyWeather(title),
       title,
       source: source || "News",
@@ -149,7 +164,7 @@ export function parseRssItems(xml, region) {
 }
 
 async function fetchFeed(feed, days = WINDOW_DAYS) {
-  const url = buildGoogleNewsUrl(feed.query, feed.sites, feed.hl, feed.gl, feed.ceid, days)
+  const url = buildGoogleNewsUrl(feed.query, feed.hl, feed.gl, feed.ceid, days)
   const res = await fetch(url, {
     headers: { "User-Agent": "MellowAndTaleNotes/1.0 (+https://notes.mellowandtale.com)" },
     signal: AbortSignal.timeout(12000),
@@ -157,6 +172,18 @@ async function fetchFeed(feed, days = WINDOW_DAYS) {
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${feed.region} (${feed.hl})`)
   const xml = await res.text()
   return parseRssItems(xml, feed.region)
+}
+
+function selectTopForRegion(candidates) {
+  // Prefer curated SEA outlets first; only fall back to other outlets if fewer than MAX_PER_REGION
+  const trusted = candidates
+    .filter((i) => i.trusted)
+    .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
+  const others = candidates
+    .filter((i) => !i.trusted)
+    .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
+
+  return [...trusted, ...others].slice(0, MAX_PER_REGION).map(({ trusted: _t, ...rest }) => rest)
 }
 
 async function main() {
@@ -178,9 +205,9 @@ async function main() {
     }
   }
 
-  // If either region had a quiet 14-day window (< 2 items), widen that region to 30 days
+  // If either region has fewer than 2 trusted items in 14d, widen to 30d
   for (const region of ["SG", "ID"]) {
-    if (byRegion[region].length < 2) {
+    if (byRegion[region].filter((i) => i.trusted).length < 2) {
       const fallbackFeeds = FEEDS.filter((f) => f.region === region)
       const fallbackResults = await Promise.allSettled(fallbackFeeds.map((f) => fetchFeed(f, 30)))
       for (const res of fallbackResults) {
@@ -197,14 +224,11 @@ async function main() {
     }
   }
 
-  const items = [
-    ...byRegion.SG
-      .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
-      .slice(0, MAX_PER_REGION),
-    ...byRegion.ID
-      .sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
-      .slice(0, MAX_PER_REGION),
-  ].sort((a, b) => (b.publishedAt || "").localeCompare(a.publishedAt || ""))
+  const sgItems = selectTopForRegion(byRegion.SG)
+  const idItems = selectTopForRegion(byRegion.ID)
+  const items = [...sgItems, ...idItems].sort((a, b) =>
+    (b.publishedAt || "").localeCompare(a.publishedAt || ""),
+  )
 
   if (items.length === 0 && fs.existsSync(OUT_PATH)) {
     console.warn("[weather-report] No fresh items fetched; keeping existing weather-report.json.")
@@ -227,7 +251,7 @@ async function main() {
   fs.mkdirSync(path.dirname(OUT_PATH), { recursive: true })
   fs.writeFileSync(OUT_PATH, JSON.stringify(payload, null, 2) + "\n", "utf8")
   console.log(
-    `[weather-report] Wrote ${items.length} items (SG: ${byRegion.SG.slice(0, MAX_PER_REGION).length}, ID: ${byRegion.ID.slice(0, MAX_PER_REGION).length}) to ${OUT_PATH}`,
+    `[weather-report] Wrote ${items.length} items (SG: ${sgItems.length}, ID: ${idItems.length}) to ${OUT_PATH}`,
   )
 }
 

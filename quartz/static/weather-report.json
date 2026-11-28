@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-11-28T14:33:40.323Z",
+  "updatedAt": "2026-11-28T14:34:32.217Z",
   "updatedLabel": "SAT, 28 NOV",
   "items": [
     {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "Tourist in Chile battered by strong winds while crossing rope bridge",
-      "source": "CNA",
-      "publishedAt": "2026-11-28T14:03:27.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1NEc1lrYmNBckRGUDRkcTFaNW4wZ3NUOUtwM2N5R2NGZXQyOEFER0J0MVpTeEU1NEdHcUQ0TzBCeEo3eXQtYzA5SGlfelJES3BLalc3c0hvRGtGZVp2UjBuNE8xMVRURDJkdUZqdWh6WUdZc29MaVJZZkU0eUpQUDBZNC1SN0tfTDdmYUJ1UXJ3QmNIVEUyc2VGWE9UeFl3R2ZHN0tSVGd0TVFzMUxIOG5B?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "Deep Dive: Internship experience more important than a degree?",
-      "source": "CNA",
-      "publishedAt": "2026-11-28T14:03:26.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnItUFk5dEJHd1NxN19WNnI2QU4yQ1J0VVh2bkNkcFJuUmhIeDA4ZkY3REE4Q2RFSWJTekpIVUJzTGZUZThkampJaUtQd0p3TkxSd1FJc2VXUThXYTlIY094UFFaUGhubk1FY1Z5Sk0xTTZsWEJYNVNDdVdXa2tQTXJCaGZDSWVrUlY0NG1pTjhuWG1PSW45QjcwTXh4ejU4YkE?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "At least 22 injured after Hong Kong ferry crashes into oil depot dock",
-      "source": "CNA",
-      "publishedAt": "2026-11-28T14:03:21.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlU0azVXaEhvN3pGWFFoRWswUlBPR1dabEo3bHdIYUk0cGV6R253VmpOek0xX3pUdlowNEU0aWNQOTFRcXBGeTZlQk1hVGZyNU5EME54YlptWmpLUVlrN19mXzlSNjI4bnMwS04zR0xZN044SnFLQmZ5ODZsUXIyMUl0SzdRZHd1NXRzTHY5Wi1oODRoNEpBdlNtQkZmckRjSjg5a0JEcmZaYWhX?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "China’s Tiangong space station welcomes new crew",
-      "source": "CNA",
-      "publishedAt": "2026-11-28T13:42:40.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkdlbXpnbjJHeTlfRWdGelNWZ2E2MFBYWHoyOHc0NUdUNnBEakJkMXVLZ000elp1UkdHcElUMDlKSWtSaWtUYm1rUC1PVWZiUUVCZXlsWURNcDkweFZVZldkQ3ZZSWhoLWppUWp6NTFnXzQ2SXdCSEVIRXdmbFJtU3JFbnZ6d3hDemt6UXd5TTRNWU9FNnFhQWdB?oc=5"
-    },
-    {
       "region": "ID",
-      "weather": "cloud",
-      "title": "Kapolda Jatim tegaskan tak ada perlakuan istimewa bagi 4 ABH",
-      "source": "Antara News jatim",
-      "publishedAt": "2026-11-28T13:15:58.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEZuR0hPLU5CMmtqWmxMUWNfdmYxZE5UVEFPcWhEdTRMRFJXdE5ZOHgxLUQzU3VnTEFjZkI2YkFZZmtCUDNiMWJ1QmxWVFdHN0U2VWZMMVhYY1dhTEpDNnZ3VmdMN2VyWFVWbmlsYUg0S2MwLUJ0ZzQ0UXZYbGx5MGpiV3lTcExRejhCSFF4V01MdTBHajhjdUNPLXRrWTJrcmVMY0lR?oc=5"
-    },
-    {
-      "region": "ID",
-      "weather": "cloud",
-      "title": "Menteri PPPA tekankan penguatan pola asuh jadi tanggung jawab bersama",
-      "source": "Antara News jatim",
-      "publishedAt": "2026-11-28T12:43:51.000Z",
-      "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjR6VUNPclk5djNITjZ0Mmc0TjZ3WWViRktaNXdrU1AxZ1lpd3k1YUJDZl9VWW5VV1Nzd1ZGNUhlNWU2SFZqcGNtTTUzRkhRam4yZHJMMDJSLXYxSXB0OXctczVUX0JyUFh3aWZ6eERRZWhvVzN4RVhHVnpCZmNfZ2pKN2E0eWFBSWlXUG91TWlDM0pnb0RGcGVzTVVra3plbjBPWUxYVlNTbWdWY0hFVUM3Z9IBuAFBVV95cUxPR2R5VFRGWHFDMVJrdzZVNGMxbHA1TExOQndjU3QxMUp2alhoX2lnVlNJUnJ0ZGJncjhPaDlidEdYWFhUaXByY0gzajltaERHMFVDaDlPOE5CTmF3eEJFbmE3ZTlsVF8zWnU5UEN6NkpxQXFCNjY5RTVGLTBHanRHZElpd2hpNm5NNUxILXdGWkpkQ2Rva3dyZ0dzb1V0U2t0N0dTY3ZBR2xEYTBlM1ZkZU9ONkJpQnVL?oc=5"
-    },
-    {
-      "region": "ID",
-      "weather": "sun",
-      "title": "Baleg DPR pastikan sempurnakan dua regulasi perlindungan anak",
+      "weather": "rain",
+      "title": "Baznas berikan pembinaan mental mahasiswa untuk cegah stres akademik",
       "source": "ANTARA News",
-      "publishedAt": "2026-11-28T11:43:16.000Z",
+      "publishedAt": "2026-11-28T08:38:35.000Z",
       "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTNFUmFBS0NwdmYzY25VYTNLVjlOeGxHeVg4ZDdBYlk0aTJhU1pUelY4czA5U3Y2bXUyUGJJOEJtOE9mV2NEemFncm95ZjNsTV9ydktXZEprcnc4YTU1bWszVDRwRzhHMkl5RElHUFZDVy00cE91eDEzc01DVlBDeG9KZGdKOGpXM2l5X3B2QXJkd2YxLTVqX1Fwc2JlZW1vcm13Rw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWUUyLWZXbWpMd0VOaVVzaV9DaUFmamp5elk3WEpVMDlCSHpvWDB0MzlBbkI1eFdQcVVrMmN4dlFqVGVhWndDOFdDajFtMWFLMVhzM1dSVnJTRzUxQmtfM29BM2g1SHotaWdTOXMzaTF5a1JQaThXVkYwTFN6dkx2blhrOV96NTk1cWs5NlFwSTY3VTFId0tvbXNsTkdYdjVrU1pjR3NOSGJ5SzllQjlRUmtwdF9pNW94ZF9RZ0VfVjdJOVg5ZW1lbkhWWVljV1lDV0k1YTNnVmVLcnUyNlE2R0ZORzM0WDhVcWktaU8xYVFLS21kZnRwUjhIZ05uckljbTE2Y2xNVG3SAbIBQVVfeXFMTjRkWHFUeUpTSFFtVXhlQlFiNTVzSThERHktX2pWek5EU2VRd1BSN0J5WU02SUJaYWcwTmdvcVVxbmxFT2JyVm05cVE4MHlYcW1yRzRZdTJ5UEF5Z3NNS0JST3BDNUhIUkdMTXdVRm41UC1kWmE2ZzJHdXdNRklXWkN4T3FTZlhvOUpzbmpPNVJ6QmpNb1hidkdnWUpaY2M2S0U3OUZobVU5WlJ0ZjFhWGF4QQ?oc=5"
     },
     {
       "region": "ID",
       "weather": "cloud",
-      "title": "Kementerian LH tanam 500 pohon ficus di Magetan",
-      "source": "Antara News jatim",
-      "publishedAt": "2026-11-28T11:22:02.000Z",
+      "title": "Berani Mencari Pertolongan, Langkah Penting Menuju Kesehatan Mental Halaman 1",
+      "source": "Kompasiana.com",
+      "publishedAt": "2026-11-28T05:19:29.000Z",
       "dateLabel": "28 Nov",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQci1aSENwaDdGY0FILXNEaE9Oa3VudGw0SUt3X0tKYTVEa2hnaDZOY0czM0E1OG1remRoR0lVaHpUMlRLdGpFRG54WE8zWTg4RVNKT3pSYTliM3hRSFJhOXpoVC1RTGN4YnAyY21kdGRIVE1GamY3X0VUYWdxQVppU00tRi1xU2lnXzFCU3FzSWF1a1Ns?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRmRrWlAzV3VQOHNPd1hiM2h4WTJ4YmhHUGJNVU4yUDl2aFBEbDA5ZkRJRlI3WWdCRlFuaGZidy1mTHlLd2hUNW54VVdlRWhRXzZucUIxcFdxcFdaNGtneWhDZDBUaDBsX0Z1YWNGbzJNTEZpd0NCYnJVWEM3djFTNmlzd1ZLQWZ6a0xUVVhlX1preHJobjd2QUphb19PbW9SdmJkSkRGcl90dENSeW45WDdiRTVaeEZWYjBjb0tBT0V3bXctbEcwdQ?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "British boxer Tyson Fury cleared to fight Anthony Joshua after mental health concerns",
+      "source": "The Straits Times",
+      "publishedAt": "2026-11-27T10:55:00.000Z",
+      "dateLabel": "27 Nov",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObV9la0lWbWpPLXBMc1JXQndIQXhsbTNvYVlzTDFoTHhxeUxtc19FQlpuNUVzVUNhU1hsVVZsbFdQMzVsWUtzVmU0dHhEd3NuSnExSWFScE1XaVJuWjB4MUFVSjZZUENGRWVrcnFXVUlubTZyNkxGQ2Nad21rWGhvV0pkeDZGSUFPaTc0X05sbURndXNyMWFRRWlpaDFKU01a?oc=5"
+    },
+    {
+      "region": "ID",
+      "weather": "cloud",
+      "title": "MTsN 4 Bantul Gelar Seminar Kesehatan Jiwa",
+      "source": "Kompasiana.com",
+      "publishedAt": "2026-11-27T07:46:11.000Z",
+      "dateLabel": "27 Nov",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLTNVWWxyOTRlTGFpSlJURXMyelAwbHY5NGNfU0YwNzZpU2tfUE55N2xrR1JNeUhsWk5iUlhmX0s3WFY4cGtLU0d6NjhyTFRSZzlSVXRhSUFQT2JGM1gzWWh4ZlZjRTBTTVhzNHRZbjdNQnF1RGlwclJIdndWQlE2VTJDV3d1RUswUzRfQ3RjVUVQZHE4V0RlOHlTNWkzNXptUGdmWXUzdEZBbjJl?oc=5"
+    },
+    {
+      "region": "ID",
+      "weather": "cloud",
+      "title": "UNS soroti kesehatan mental di kalangan mahasiswa lewat seminar nasional",
+      "source": "ANTARA News Jateng",
+      "publishedAt": "2026-11-27T07:17:24.000Z",
+      "dateLabel": "27 Nov",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYWNmdlBMR2ZjQ3M5ZS1ScUdKY1J4d182T21XU2hhcGw4YWRRWWdFdWlENU9DQmRrREZ5cVR4WmJaY09fbTRJWUloTWpDSkhwaWNKMW5TYzVCQWVNaV9SMGdvWEJNaGNsMmJMQlQ5ZzVsbkpDZXc3TDN1Z3FYcmhvM2VCandjZFJLT2dKSzFlTzI4ZVVFenZucGM1blBPSjZKaUI3Ni1ETF9GbVRXUXZDaE5CZ1Bzejg?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "rain",
+      "title": "Is It True That PDA Is Driven by Anxiety?",
+      "source": "Psychology Today",
+      "publishedAt": "2026-11-26T23:31:16.000Z",
+      "dateLabel": "27 Nov",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTZkRzVUcUh5Z2todEpwbWlQTUJ6cnZuVC1rNlg2MldfcE5vd0dTRXItWlNlSS01TjJkendQb252ek9WMVJvQUJlVTdjUkM4UWd4R3dDckVlSzRXX0U2c1ZsNGIyRTdGa29qSkM5a3VESXNDUmZ2Y1dITVNmLVpvbFR0TkpBZ3FNVnBJZDBRU25ZVURPRFZnTDZjTk5IMDFDMUdnUi1lOUQyZnhRRzJhZTVR?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "Three Ways Families Can Make Mental Health Problems Worse",
+      "source": "Psychology Today",
+      "publishedAt": "2026-11-25T20:26:19.000Z",
+      "dateLabel": "26 Nov",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0RvclZWR0JrZENySTNQbnpIOVNrWWNUQVBBWWFpUTVKX21ESkVzelZ2NWdDLU1sUW5qY2tSWDV0ZTBTNGxTeWVVUDB1MzJTT2QzQWhJS0IxTE5ZVUZyUElXRnctdVdRQmZRcDNpQlpxZ014UVVmT1ZNdEkyaHlOaDBFMW1yQjFLc2RJT0hzM3ZYVWtrNmJFeWxTeTh1TUpYajNFTEE1dVNza2tXX2dMd0hlc2psZ29JLWhVbGM5bWxlVDRhRXpxTktHVWQ?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "From Bras Basah's 'Insane Hospital' to the new National Centre for Mental Health in 2027: A history of S'pore's only psychiatric hospital",
+      "source": "Mothership",
+      "publishedAt": "2026-11-25T09:17:27.000Z",
+      "dateLabel": "25 Nov",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSmNIVzVLdUlwazhTODhMLW5ZMGVDTDlWWFVSVC1UX0p6X05pUXJ0b0dKdjJrek9KZ3M1LU1YOXdrNm9OdnlobXlxYmN2MnkyMzJsS0pkQ0hodw?oc=5"
     }
   ]
 }
