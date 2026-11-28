@@ -31,8 +31,8 @@ configuration:
         highlight: rgba(255, 206, 0, 0.22)
         textHighlight: "#ffce00d9"
       darkMode:
-        light: "#0e182a"
-        lightgray: "#132749"
+        light: "#050a1a"
+        lightgray: "#0b1736"
         gray: "#6497ed"
         darkgray: "#e9eef6"
         dark: "#fafcff"

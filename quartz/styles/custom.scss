@@ -74,7 +74,7 @@ blockquote {
 }
 
 html[saved-theme="dark"] blockquote {
-  background-color: #132749;
+  background-color: var(--lightgray);
 }
 
 // ASCII SG/ID Mental Health Weather Report (right sidebar, above Graph View)
