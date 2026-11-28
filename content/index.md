@@ -1,5 +1,5 @@
 ---
-title: Notes — Mellow & Tale
+title: Every tale matters, even our own.
 description: Essays, field notes, and reflections on wellbeing, helping roles, and making stories out of rainy days.
 ---
 
