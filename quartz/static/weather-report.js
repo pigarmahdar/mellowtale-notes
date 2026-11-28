@@ -101,7 +101,7 @@
     const list = el("ul", "mt-weather-list")
     const filtered = (data.items || [])
       .filter((item) => activeRegion === "ALL" || item.region === activeRegion)
-      .slice(0, 3)
+      .slice(0, 5)
 
     if (filtered.length === 0) {
       list.appendChild(el("li", "mt-weather-empty", "> clear skies (no items yet)"))
