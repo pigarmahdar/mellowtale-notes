@@ -1,78 +1,78 @@
 {
-  "updatedAt": "2026-11-28T14:29:21.575Z",
+  "updatedAt": "2026-11-28T14:33:40.323Z",
   "updatedLabel": "SAT, 28 NOV",
   "items": [
     {
       "region": "SG",
       "weather": "cloud",
-      "title": "Three Ways Families Can Make Mental Health Problems Worse",
-      "source": "Psychology Today",
-      "publishedAt": "2026-11-25T20:26:19.000Z",
-      "dateLabel": "26 Nov",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN0RvclZWR0JrZENySTNQbnpIOVNrWWNUQVBBWWFpUTVKX21ESkVzelZ2NWdDLU1sUW5qY2tSWDV0ZTBTNGxTeWVVUDB1MzJTT2QzQWhJS0IxTE5ZVUZyUElXRnctdVdRQmZRcDNpQlpxZ014UVVmT1ZNdEkyaHlOaDBFMW1yQjFLc2RJT0hzM3ZYVWtrNmJFeWxTeTh1TUpYajNFTEE1dVNza2tXX2dMd0hlc2psZ29JLWhVbGM5bWxlVDRhRXpxTktHVWQ?oc=5"
+      "title": "Tourist in Chile battered by strong winds while crossing rope bridge",
+      "source": "CNA",
+      "publishedAt": "2026-11-28T14:03:27.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOM1NEc1lrYmNBckRGUDRkcTFaNW4wZ3NUOUtwM2N5R2NGZXQyOEFER0J0MVpTeEU1NEdHcUQ0TzBCeEo3eXQtYzA5SGlfelJES3BLalc3c0hvRGtGZVp2UjBuNE8xMVRURDJkdUZqdWh6WUdZc29MaVJZZkU0eUpQUDBZNC1SN0tfTDdmYUJ1UXJ3QmNIVEUyc2VGWE9UeFl3R2ZHN0tSVGd0TVFzMUxIOG5B?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "Deep Dive: Internship experience more important than a degree?",
+      "source": "CNA",
+      "publishedAt": "2026-11-28T14:03:26.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTnItUFk5dEJHd1NxN19WNnI2QU4yQ1J0VVh2bkNkcFJuUmhIeDA4ZkY3REE4Q2RFSWJTekpIVUJzTGZUZThkampJaUtQd0p3TkxSd1FJc2VXUThXYTlIY094UFFaUGhubk1FY1Z5Sk0xTTZsWEJYNVNDdVdXa2tQTXJCaGZDSWVrUlY0NG1pTjhuWG1PSW45QjcwTXh4ejU4YkE?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "At least 22 injured after Hong Kong ferry crashes into oil depot dock",
+      "source": "CNA",
+      "publishedAt": "2026-11-28T14:03:21.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZlU0azVXaEhvN3pGWFFoRWswUlBPR1dabEo3bHdIYUk0cGV6R253VmpOek0xX3pUdlowNEU0aWNQOTFRcXBGeTZlQk1hVGZyNU5EME54YlptWmpLUVlrN19mXzlSNjI4bnMwS04zR0xZN044SnFLQmZ5ODZsUXIyMUl0SzdRZHd1NXRzTHY5Wi1oODRoNEpBdlNtQkZmckRjSjg5a0JEcmZaYWhX?oc=5"
+    },
+    {
+      "region": "SG",
+      "weather": "cloud",
+      "title": "China’s Tiangong space station welcomes new crew",
+      "source": "CNA",
+      "publishedAt": "2026-11-28T13:42:40.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQkdlbXpnbjJHeTlfRWdGelNWZ2E2MFBYWHoyOHc0NUdUNnBEakJkMXVLZ000elp1UkdHcElUMDlKSWtSaWtUYm1rUC1PVWZiUUVCZXlsWURNcDkweFZVZldkQ3ZZSWhoLWppUWp6NTFnXzQ2SXdCSEVIRXdmbFJtU3JFbnZ6d3hDemt6UXd5TTRNWU9FNnFhQWdB?oc=5"
+    },
+    {
+      "region": "ID",
+      "weather": "cloud",
+      "title": "Kapolda Jatim tegaskan tak ada perlakuan istimewa bagi 4 ABH",
+      "source": "Antara News jatim",
+      "publishedAt": "2026-11-28T13:15:58.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbEZuR0hPLU5CMmtqWmxMUWNfdmYxZE5UVEFPcWhEdTRMRFJXdE5ZOHgxLUQzU3VnTEFjZkI2YkFZZmtCUDNiMWJ1QmxWVFdHN0U2VWZMMVhYY1dhTEpDNnZ3VmdMN2VyWFVWbmlsYUg0S2MwLUJ0ZzQ0UXZYbGx5MGpiV3lTcExRejhCSFF4V01MdTBHajhjdUNPLXRrWTJrcmVMY0lR?oc=5"
+    },
+    {
+      "region": "ID",
+      "weather": "cloud",
+      "title": "Menteri PPPA tekankan penguatan pola asuh jadi tanggung jawab bersama",
+      "source": "Antara News jatim",
+      "publishedAt": "2026-11-28T12:43:51.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcjR6VUNPclk5djNITjZ0Mmc0TjZ3WWViRktaNXdrU1AxZ1lpd3k1YUJDZl9VWW5VV1Nzd1ZGNUhlNWU2SFZqcGNtTTUzRkhRam4yZHJMMDJSLXYxSXB0OXctczVUX0JyUFh3aWZ6eERRZWhvVzN4RVhHVnpCZmNfZ2pKN2E0eWFBSWlXUG91TWlDM0pnb0RGcGVzTVVra3plbjBPWUxYVlNTbWdWY0hFVUM3Z9IBuAFBVV95cUxPR2R5VFRGWHFDMVJrdzZVNGMxbHA1TExOQndjU3QxMUp2alhoX2lnVlNJUnJ0ZGJncjhPaDlidEdYWFhUaXByY0gzajltaERHMFVDaDlPOE5CTmF3eEJFbmE3ZTlsVF8zWnU5UEN6NkpxQXFCNjY5RTVGLTBHanRHZElpd2hpNm5NNUxILXdGWkpkQ2Rva3dyZ0dzb1V0U2t0N0dTY3ZBR2xEYTBlM1ZkZU9ONkJpQnVL?oc=5"
     },
     {
       "region": "ID",
       "weather": "sun",
-      "title": "Aman Group Expands Its Vision of Wellbeing with the Introduction of ATMA",
-      "source": "Prestige Online - Singapore",
-      "publishedAt": "2026-11-25T17:38:45.000Z",
-      "dateLabel": "26 Nov",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQM2RMdHpsWC1WOFRVLU5feGwxbDNxZjZqYjk0Yi11aThCTm52QzM4TDUxQ1Z0anhqS2xMQlpYZ0MwRTYzRmNIOWdFMGpHOERmWHoxN0YzQmpKWEVaRDYwVjdvLUJMbVM4MjM1eE9FZnZ2R0FBYnpYSUdYczFQVjE1cNIBhgFBVV95cUxNamRBd3c5NkNJZTI4LVl6T0JwM3dleGlpaHBVMzlaS200b3J0bHBlSkRjRXpZMHpUWldHR3hadEdWY2g3SUN5MkF6aVVqZUtOZkg3YVNSU3dPY0VfOFByTzNHTFRKa25iY1dRX25lTGVHMHlLdmMySXJnY3QzQ1p0R2xKTGR1UQ?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "From Bras Basah's 'Insane Hospital' to the new National Centre for Mental Health in 2027: A history of S'pore's only psychiatric hospital",
-      "source": "Mothership",
-      "publishedAt": "2026-11-25T09:17:27.000Z",
-      "dateLabel": "25 Nov",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQSmNIVzVLdUlwazhTODhMLW5ZMGVDTDlWWFVSVC1UX0p6X05pUXJ0b0dKdjJrek9KZ3M1LU1YOXdrNm9OdnlobXlxYmN2MnkyMzJsS0pkQ0hodw?oc=5"
+      "title": "Baleg DPR pastikan sempurnakan dua regulasi perlindungan anak",
+      "source": "ANTARA News",
+      "publishedAt": "2026-11-28T11:43:16.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTNFUmFBS0NwdmYzY25VYTNLVjlOeGxHeVg4ZDdBYlk0aTJhU1pUelY4czA5U3Y2bXUyUGJJOEJtOE9mV2NEemFncm95ZjNsTV9ydktXZEprcnc4YTU1bWszVDRwRzhHMkl5RElHUFZDVy00cE91eDEzc01DVlBDeG9KZGdKOGpXM2l5X3B2QXJkd2YxLTVqX1Fwc2JlZW1vcm13Rw?oc=5"
     },
     {
       "region": "ID",
       "weather": "cloud",
-      "title": "Indonesia urges employers to address psychosocial risks and strengthen workplace mental health safeguards",
-      "source": "People Matters Global",
-      "publishedAt": "2026-11-18T10:57:16.000Z",
-      "dateLabel": "18 Nov",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUXNCeXUzZ2g2RVZtaDdsSTlkYVZEd3ZGYTIxSzRLV1BsM3ExQVNDX2RJcHhzakNJak03WFJSNjdLYnpPblVrU2hFbFNiVC1hZkpYWXFkeUEzb04xTFBtc3NUY0dGVnJyeXlmanh5dm9wd0hLSVVNWm9ZUWZUNGM1UjMxNEJsaVhqc21pY0lMTXFPR1RqdzRodFZCb2YwVkpQcE54bVlpN2hWZWQ0bmhsT0VWcW94dGdHV3FrX1pHWlh2WV9Ga0l2N2ZsSzNtcWY4SkpObERRLTBDR0paazBqaDdUeVBqd016UG1IQTFrbGxKRFNP?oc=5"
-    },
-    {
-      "region": "ID",
-      "weather": "rain",
-      "title": "GASA: 75% of Indonesian Scam Victims Report Mental Health Struggles",
-      "source": "Tempo.co English",
-      "publishedAt": "2026-11-17T08:00:00.000Z",
-      "dateLabel": "17 Nov",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTUtCVjBOMDQxSi00SzRwT3hNdFd2UFBNeEpvaWdBeS0zdzB5XzBjZjlLSDA2NlN3YXR3Z1l4bXNCZUdfaFdXQ3hJVVdLeFBXMF8wNFU1Z3pTR2JZT2NlcW1CRnFueW0zbzItdEx5THNMZHUzZ045ejI3U1VZVU1Ybko3V2FsTGtjandxQ2c4d1FwVTFXUFJvVWJ4ZE05dFU?oc=5"
-    },
-    {
-      "region": "ID",
-      "weather": "sun",
-      "title": "Building sustainable mental health care in Indonesia",
-      "source": "The University of Manchester",
-      "publishedAt": "2026-11-14T14:07:51.000Z",
-      "dateLabel": "14 Nov",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOV1hMQ1VvcjRjc3pSajVQdzRteGhXbWNQcUFoclZkS2FxbG5SdUt3LVlWd3FVWVRxNmV5ZWVGYlU5c3VraUl1QnUzbUk4aE5KX3lZWFlaUzRWUU9BRlZDbkVJejZDTmo1NV9rbVBsVGN6V0x0ZUtVaUNweVBFZVlOYTJ5Y28wVngyc2c?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "Beyond the paycheck: The economic cost of mental health in Singapore’s workforce",
-      "source": "Access Partnership",
-      "publishedAt": "2026-11-10T08:00:00.000Z",
-      "dateLabel": "10 Nov",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPci13TUVaLV9SUGNlVWdTMjZrS1NrUVZULXFHSF85dGp5eUU1c3lJYXZXdWdkQ01hcWMyLXN2UG1leDhONVV3U29HRWY1OUNac3BoQVdKZ2h2QVU1TXJRYi1IMFdzd05KbmxFaGkya3pEZm5hWnFNT2JKcWlYaFR1NTQ3WUNvM2xkS3BMMTNISjNPdGRUSTU4?oc=5"
-    },
-    {
-      "region": "SG",
-      "weather": "cloud",
-      "title": "VR mental health experience in Singapore and more briefs",
-      "source": "Healthcare IT News",
-      "publishedAt": "2026-10-29T07:00:00.000Z",
-      "dateLabel": "29 Oct",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXhlckhFNFkzclRsb0xSVDkzOG8tLWN4b0hzV3hoa09pSGxaUFM0RE5RX0NGbTN2TXptQlhrWklLUTdyWWdoa3dNYzdFMjVpUHdFSHhrSXNlXzcyWFhjV2JEMWxMS2NrWnFhWkp1TGxMbmVCQloxTG1BRnUyM1U2b1B3cTVsdlVnbzNiX1hmNUhTdlJ6ZEpEYzQwdTQ?oc=5"
+      "title": "Kementerian LH tanam 500 pohon ficus di Magetan",
+      "source": "Antara News jatim",
+      "publishedAt": "2026-11-28T11:22:02.000Z",
+      "dateLabel": "28 Nov",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQci1aSENwaDdGY0FILXNEaE9Oa3VudGw0SUt3X0tKYTVEa2hnaDZOY0czM0E1OG1remRoR0lVaHpUMlRLdGpFRG54WE8zWTg4RVNKT3pSYTliM3hRSFJhOXpoVC1RTGN4YnAyY21kdGRIVE1GamY3X0VUYWdxQVppU00tRi1xU2lnXzFCU3FzSWF1a1Ns?oc=5"
     }
   ]
 }
