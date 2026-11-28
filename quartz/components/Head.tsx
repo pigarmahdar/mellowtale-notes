@@ -108,6 +108,7 @@ export default (() => {
         )}
 
         <link rel="icon" href={iconPath} />
+        <script src={joinSegments(baseDir, "static/weather-report.js")} defer />
         <meta name="description" content={description} />
         <meta name="generator" content="Quartz" />
 

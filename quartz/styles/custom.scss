@@ -76,3 +76,193 @@ blockquote {
 html[saved-theme="dark"] blockquote {
   background-color: #132749;
 }
+
+// ASCII SG/ID Mental Health Weather Report (right sidebar)
+.mt-weather {
+  font-family: var(--codeFont), monospace;
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--darkgray);
+  background: var(--light);
+  border: 1.5px solid var(--mt-navy);
+  box-shadow: -4px 4px 0 var(--mt-navy);
+  border-radius: 4px;
+  padding: 0.75rem 0.8rem;
+  margin-top: 0.25rem;
+}
+
+.mt-weather-header {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.mt-weather-art {
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent !important;
+  font-family: var(--codeFont), monospace;
+  font-size: 0.62rem;
+  line-height: 1.15;
+  color: var(--mt-blue);
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.mt-weather-title {
+  font-weight: 700;
+  color: var(--mt-navy);
+  letter-spacing: 0.04em;
+}
+
+.mt-weather-sub {
+  font-size: 0.66rem;
+  color: var(--mt-blue);
+  font-weight: 600;
+}
+
+.mt-weather-date {
+  font-size: 0.64rem;
+  opacity: 0.72;
+}
+
+.mt-weather-rule {
+  margin: 0.45rem 0;
+  color: var(--gray);
+  overflow: hidden;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.mt-weather-filters {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.mt-weather-pill {
+  font-family: var(--codeFont), monospace;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.15rem 0.4rem;
+  border: 1.5px solid var(--mt-navy);
+  border-radius: 3px;
+  background: transparent;
+  color: var(--mt-navy);
+  cursor: pointer;
+
+  &:hover,
+  &.is-active {
+    background: var(--mt-yellow);
+    color: var(--mt-navy);
+    box-shadow: -2px 2px 0 var(--mt-navy);
+  }
+}
+
+.mt-weather-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.mt-weather-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+}
+
+.mt-weather-badge {
+  color: var(--mt-blue);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.mt-weather-glyph {
+  flex-shrink: 0;
+  font-weight: 700;
+
+  &.is-sun {
+    background: var(--mt-yellow);
+    color: var(--mt-navy);
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+
+  &.is-rain {
+    color: var(--mt-blue);
+  }
+
+  &.is-cloud {
+    color: var(--gray);
+  }
+}
+
+.mt-weather-link {
+  color: var(--darkgray);
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1.35;
+
+  &:hover {
+    color: var(--mt-blue);
+    text-decoration: underline;
+    text-decoration-color: var(--mt-yellow);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 2px;
+  }
+}
+
+.mt-weather-byline {
+  font-size: 0.64rem;
+  opacity: 0.72;
+  margin-top: 0.1rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mt-weather-footer,
+.mt-weather-empty {
+  margin-top: 0.6rem;
+  padding-top: 0.45rem;
+  border-top: 1px dashed var(--lightgray);
+  font-size: 0.64rem;
+  opacity: 0.72;
+}
+
+html[saved-theme="dark"] .mt-weather {
+  border-color: #4d8cff;
+  box-shadow: -4px 4px 0 #4d8cff;
+
+  .mt-weather-art,
+  .mt-weather-sub,
+  .mt-weather-badge,
+  .mt-weather-glyph.is-rain {
+    color: #4d8cff;
+  }
+
+  .mt-weather-title {
+    color: #fafcff;
+  }
+
+  .mt-weather-pill {
+    border-color: #4d8cff;
+    color: #e9eef6;
+
+    &:hover,
+    &.is-active {
+      background: var(--mt-yellow);
+      color: var(--mt-navy);
+      border-color: var(--mt-yellow);
+      box-shadow: -2px 2px 0 #4d8cff;
+    }
+  }
+
+  .mt-weather-link:hover {
+    color: var(--mt-yellow);
+  }
+}

@@ -14,6 +14,7 @@
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
     "sync": "./scripts/sync-blog.sh sync",
+    "weather": "node scripts/fetch-weather-report.mjs",
     "preview": "./scripts/sync-blog.sh preview",
     "publish": "./scripts/sync-blog.sh publish",
     "docs": "npx quartz build --serve -d docs",

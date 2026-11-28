@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - main
+  schedule:
+    # Every Monday at 09:00 SGT (01:00 UTC) to refresh the SG/ID Weather Report
+    - cron: "0 1 * * 1"
   workflow_dispatch:
 
 permissions:
@@ -33,6 +36,9 @@ jobs:
 
       - name: Install Quartz plugins
         run: npx quartz plugin install
+
+      - name: Fetch SG/ID Mental Health Weather Report
+        run: node scripts/fetch-weather-report.mjs
 
       - name: Build Quartz
         run: npx quartz build
