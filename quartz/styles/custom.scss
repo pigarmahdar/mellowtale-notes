@@ -1,3 +1,48 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+:root {
+  --mt-blue: #001ff9;
+  --mt-navy: #0f0075;
+  --mt-yellow: #ffce00;
+  --mt-ice: #dff0ff;
+}
+
+// Yellow underline on article links
+article a:not(.internal-tag) {
+  text-decoration: underline;
+  text-decoration-color: var(--mt-yellow);
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 3px;
+
+  &:hover {
+    background-color: rgba(255, 206, 0, 0.35);
+    border-radius: 3px;
+  }
+}
+
+// Crisp yellow marker for ==highlighted text== and <u>
+mark,
+.text-highlight {
+  background-color: var(--mt-yellow);
+  color: var(--mt-navy);
+  padding: 0.05em 0.25em;
+  border-radius: 3px;
+}
+
+u {
+  text-decoration-color: var(--mt-yellow);
+  text-decoration-thickness: 2.5px;
+  text-underline-offset: 3px;
+}
+
+// Editorial blockquote in M&T blue + ice tint
+blockquote {
+  border-left: 4px solid var(--mt-blue);
+  background-color: var(--mt-ice);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0 8px 8px 0;
+}
+
+html[saved-theme="dark"] blockquote {
+  background-color: #132749;
+}
