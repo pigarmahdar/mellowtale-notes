@@ -8,16 +8,33 @@
 }
 
 // Replace top-left page-title text with Mellow & Tale logo
+.page-title {
+  width: 100%;
+  margin: 0;
+}
+
 .page-title a {
-  display: inline-block;
-  width: 72px;
-  height: 72px;
-  background: url("/static/logo.svg") no-repeat left center / contain;
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1 / 1;
+  background: url("/static/logo.png") no-repeat center center / contain;
   font-size: 0;
   line-height: 0;
   color: transparent;
   overflow: hidden;
-  vertical-align: middle;
+}
+
+@media (max-width: 800px) {
+  .page-title {
+    width: auto;
+  }
+
+  .page-title a {
+    width: 52px;
+    height: 52px;
+    max-width: none;
+  }
 }
 
 // Yellow underline on article links
