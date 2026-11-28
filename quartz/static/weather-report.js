@@ -7,15 +7,23 @@
     sun: "*o*",
   }
 
-  const ASCII_CLOUD = [
+  const CLOUD_TOP = [
     "     .--.    ",
     "  .-(    ).  ",
     " (___.__)__) ",
-    "  ' ' ' ' '  ",
   ].join("\n")
+
+  const RAIN_FRAMES = [
+    "  '  /  '  / ",
+    " /  '  /  '  ",
+    "  ,  '  ,  ' ",
+    " '  ,  '  ,  ",
+  ]
 
   let cachedData = null
   let activeRegion = "ALL"
+  let rainTimer = null
+  let frameIdx = 0
 
   function getBasePath() {
     const bp = document.body?.dataset?.basepath || ""
@@ -41,8 +49,25 @@
     container.textContent = ""
 
     const header = el("div", "mt-weather-header")
-    const art = el("pre", "mt-weather-art", ASCII_CLOUD)
+    const art = el("pre", "mt-weather-art", `${CLOUD_TOP}\n${RAIN_FRAMES[frameIdx]}`)
     art.setAttribute("aria-hidden", "true")
+
+    if (rainTimer) {
+      clearInterval(rainTimer)
+      rainTimer = null
+    }
+    const reducedMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches
+    if (!reducedMotion) {
+      rainTimer = setInterval(() => {
+        if (!document.body.contains(art)) {
+          clearInterval(rainTimer)
+          rainTimer = null
+          return
+        }
+        frameIdx = (frameIdx + 1) % RAIN_FRAMES.length
+        art.textContent = `${CLOUD_TOP}\n${RAIN_FRAMES[frameIdx]}`
+      }, 420)
+    }
 
     const meta = el("div", "mt-weather-meta")
     meta.appendChild(el("div", "mt-weather-title", "WEATHER REPORT"))
@@ -76,7 +101,7 @@
     const list = el("ul", "mt-weather-list")
     const filtered = (data.items || [])
       .filter((item) => activeRegion === "ALL" || item.region === activeRegion)
-      .slice(0, 5)
+      .slice(0, 3)
 
     if (filtered.length === 0) {
       list.appendChild(el("li", "mt-weather-empty", "> clear skies (no items yet)"))
@@ -127,9 +152,9 @@
 
       const graph = rightSidebar.querySelector(".graph")
       if (graph && graph.parentNode === rightSidebar) {
-        graph.insertAdjacentElement("afterend", box)
+        graph.insertAdjacentElement("beforebegin", box)
       } else {
-        rightSidebar.appendChild(box)
+        rightSidebar.prepend(box)
       }
     }
 
