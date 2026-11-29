@@ -77,6 +77,11 @@ html[saved-theme="dark"] blockquote {
   background-color: var(--lightgray);
 }
 
+// Match breadcrumbs font with Weather Report monospace font
+.breadcrumb-container {
+  font-family: var(--codeFont), monospace;
+}
+
 // ASCII SG/ID Mental Health Weather Report (right sidebar, above Graph View)
 .mt-weather {
   font-family: var(--codeFont), monospace;

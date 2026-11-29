@@ -37,9 +37,9 @@ configuration:
         darkgray: "#e9eef6"
         dark: "#fafcff"
         secondary: "#4d8cff"
-        tertiary: "#ffce00"
-        highlight: rgba(255, 206, 0, 0.16)
-        textHighlight: "#ffce0055"
+        tertiary: "#a00070"
+        highlight: rgba(160, 0, 112, 0.16)
+        textHighlight: "#a0007055"
   links:
     markdownLinkResolution: shortest
   contentIndex:
