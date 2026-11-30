@@ -1,12 +1,5 @@
 @use "./variables.scss" as *;
 
-:root {
-  --mt-blue: #001ff9;
-  --mt-navy: #0f0075;
-  --mt-yellow: #ffce00;
-  --mt-ice: #dff0ff;
-}
-
 // Replace top-left page-title text with Mellow & Tale logo
 .page-title {
   width: 100%;
@@ -37,62 +30,193 @@
   }
 }
 
-// Yellow underline on article links
-article a:not(.internal-tag) {
-  text-decoration: underline;
-  text-decoration-color: var(--mt-yellow);
-  text-decoration-thickness: 2.5px;
-  text-underline-offset: 3px;
-
-  &:hover {
-    background-color: rgba(255, 206, 0, 0.35);
-    border-radius: 3px;
-  }
-}
-
-// Crisp yellow marker for ==highlighted text== and <u>
-mark,
-.text-highlight {
-  background-color: var(--mt-yellow);
-  color: var(--mt-navy);
-  padding: 0.05em 0.25em;
-  border-radius: 3px;
-}
-
-u {
-  text-decoration-color: var(--mt-yellow);
-  text-decoration-thickness: 2.5px;
-  text-underline-offset: 3px;
-}
-
-// Editorial blockquote in M&T blue + ice tint
+// Editorial blockquote in M&T brand blue + tinted band
 blockquote {
-  border-left: 4px solid var(--mt-blue);
-  background-color: var(--mt-ice);
+  border-left: 4px solid var(--mt-brand);
+  background-color: var(--mt-band);
   padding: 0.75rem 1.25rem;
   border-radius: 0 8px 8px 0;
 }
 
-html[saved-theme="dark"] blockquote {
-  background-color: var(--lightgray);
-}
-
-// Match breadcrumbs font with Weather Report monospace font
-.breadcrumb-container {
-  font-family: var(--codeFont), monospace;
-}
-
-// ASCII SG/ID Mental Health Weather Report (right sidebar, above Graph View)
-.mt-weather {
-  font-family: var(--codeFont), monospace;
-  font-size: 0.72rem;
-  line-height: 1.35;
-  color: var(--darkgray);
-  background: var(--light);
-  border: 1.5px solid var(--mt-navy);
-  box-shadow: -4px 4px 0 var(--mt-navy);
+// Skip link: hidden until keyboard focus
+.skip-link {
+  position: absolute;
+  left: 0.5rem;
+  top: -100px;
+  z-index: 1000;
+  padding: 0.5rem 0.75rem;
+  background: var(--dark);
+  color: var(--light);
   border-radius: 4px;
-  padding: 0.55rem 0.7rem;
+  text-decoration: none;
+
+  &:focus {
+    top: 0.5rem;
+  }
+}
+
+/* ---------- Mellow & Tale theme ---------- */
+
+@font-face {
+  font-family: "Caveat";
+  src: url("static/fonts/Caveat.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+/* Shared tokens (same in both modes) */
+:root {
+  --bodyFont: "Source Sans 3", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --mt-brand: #005efd;
+  --mt-magenta: #d100c2;
+  --mt-purple: #9a02bb;
+  --mt-sun: #fdcd00;
+  --mt-ink: #0e182a;
+  --mt-paper: #fafcff;
+}
+
+/* Mode-specific tokens Quartz has no slot for */
+html[saved-theme="light"] {
+  --mt-surface: #fafcff; /* tint.00 cards, widgets */
+  --mt-band: #e9eef6; /* tint.10 alt bands, hover fill */
+  --mt-link-on-band: #0855d8; /* tint.60 */
+  --mt-hand: #9a02bb; /* Caveat accent = purple */
+  --mt-widget-border: #0e182a;
+}
+
+html[saved-theme="dark"] {
+  --mt-surface: #132749; /* tint.90 */
+  --mt-band: #132749;
+  --mt-link-on-band: #05a9fd;
+  --mt-hand: #fdcd00; /* Caveat accent = yellow */
+  --mt-widget-border: #143876;
+}
+
+/* Handwritten accent */
+.hand {
+  font-family: "Caveat", cursive;
+  font-size: 1.3em;
+  color: var(--mt-hand);
+}
+
+/* Links on tinted bands */
+.mt-band a,
+[data-band] a {
+  color: var(--mt-link-on-band);
+}
+
+/* Dark mode: magenta fails as text (~3.5:1); keep it for bars and fills, not words */
+html[saved-theme="dark"] a.internal:hover,
+html[saved-theme="dark"] a.external:hover {
+  color: var(--dark);
+  text-decoration: underline;
+  text-decoration-color: var(--mt-magenta);
+}
+
+/* Breadcrumb: Sora, not mono */
+.breadcrumb-container,
+.breadcrumb-element {
+  font-family: var(--bodyFont);
+}
+
+/* Explorer active item */
+.explorer a.active,
+.explorer-content ul li > a.active {
+  color: var(--mt-magenta); /* passes as text on light (~4.7:1) */
+  font-weight: 600;
+  border-left: 2px solid var(--mt-magenta);
+  border-radius: 0;
+  padding-left: 0.4rem;
+}
+
+html[saved-theme="dark"] .explorer a.active,
+html[saved-theme="dark"] .explorer-content ul li > a.active {
+  color: var(--dark); /* bar carries the magenta in dark */
+}
+
+/* ---------- Emotion tags ---------- */
+
+/* Reset NoteProperties pill wrapper so a.tag-link is the sole chip and never flips on hover */
+.note-properties .multi-select-pill:has(a.note-properties-tag),
+.note-properties .multi-select-pill:has(a.note-properties-tag):hover {
+  background: transparent;
+  padding: 0;
+  border-radius: 0;
+}
+
+/* Base chip: applies to TagList and NoteProperties table tags */
+a.tag-link,
+.note-properties .note-properties-tag,
+.note-properties .multi-select-pill:has(a.note-properties-tag):hover .note-properties-tag {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-family: var(--bodyFont);
+  font-size: 0.8rem;
+  background: var(--highlight);
+  color: var(--secondary);
+  text-decoration: none;
+}
+
+/* Emotion slugs (exact match: /tags/<slug>) */
+$mt-tag-map: (
+  anxiety #a00070 #fafcff,
+  counselling #005efd #fafcff,
+  happiness #fdcd00 #0e182a,
+  anger #fe1a49 #0e182a,
+  sadness #0f0075 #fafcff,
+  insecurity #14cbb5 #0e182a
+);
+
+@each $slug, $bg, $fg in $mt-tag-map {
+  a.tag-link[href$="/tags/#{$slug}"],
+  .note-properties .multi-select-pill:has(a.note-properties-tag):hover a.tag-link[href$="/tags/#{$slug}"] {
+    background: $bg;
+    color: $fg;
+  }
+}
+
+/* Colour suffix override (matches #<anything>/<colour> or #<colour>) */
+$mt-tag-colors: (
+  "plum" #a00070 #fafcff,
+  "purple" #9a02bb #fafcff,
+  "blue" #005efd #fafcff,
+  "yellow" #fdcd00 #0e182a,
+  "red" #fe1a49 #0e182a,
+  "navy" #0f0075 #fafcff,
+  "teal" #14cbb5 #0e182a
+);
+
+@each $color, $bg, $fg in $mt-tag-colors {
+  a.tag-link[href$="/#{$color}"],
+  .note-properties .multi-select-pill:has(a.note-properties-tag):hover a.tag-link[href$="/#{$color}"] {
+    background: $bg;
+    color: $fg;
+  }
+}
+
+html[saved-theme="dark"] a.tag-link[href$="/tags/sadness"],
+html[saved-theme="dark"] a.tag-link[href$="/navy"] {
+  box-shadow: inset 0 0 0 1px #6497ed;
+}
+
+a.tag-link:hover,
+.note-properties .note-properties-tag:hover {
+  text-decoration: underline; /* never change colour on hover */
+}
+
+/* ---------- Weather Report widget (right sidebar, above Graph View) ---------- */
+
+.mt-weather {
+  font-family: var(--bodyFont);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--gray);
+  background: var(--mt-surface);
+  border: 1px solid var(--mt-widget-border);
+  box-shadow: 4px 4px 0 var(--mt-brand);
+  border-radius: 4px;
+  padding: 0.6rem 0.75rem;
   margin-bottom: 0.75rem;
 }
 
@@ -110,31 +234,31 @@ html[saved-theme="dark"] blockquote {
   font-family: var(--codeFont), monospace;
   font-size: 0.62rem;
   line-height: 1.15;
-  color: var(--mt-blue);
+  color: var(--secondary);
   flex-shrink: 0;
   overflow: visible;
 }
 
 .mt-weather-title {
   font-weight: 700;
-  color: var(--mt-navy);
+  color: var(--dark);
   letter-spacing: 0.04em;
 }
 
 .mt-weather-sub {
-  font-size: 0.66rem;
-  color: var(--mt-blue);
+  font-size: 0.7rem;
+  color: var(--gray);
   font-weight: 600;
 }
 
 .mt-weather-date {
-  font-size: 0.64rem;
-  opacity: 0.72;
+  font-size: 0.68rem;
+  color: var(--gray);
 }
 
 .mt-weather-rule {
-  margin: 0.3rem 0;
-  color: var(--gray);
+  margin: 0.35rem 0;
+  color: var(--lightgray);
   overflow: hidden;
   white-space: nowrap;
   user-select: none;
@@ -142,26 +266,31 @@ html[saved-theme="dark"] blockquote {
 
 .mt-weather-filters {
   display: flex;
-  gap: 0.3rem;
-  margin-bottom: 0.4rem;
+  gap: 0.35rem;
+  margin-bottom: 0.45rem;
 }
 
 .mt-weather-pill {
-  font-family: var(--codeFont), monospace;
-  font-size: 0.68rem;
+  font-family: var(--bodyFont);
+  font-size: 0.7rem;
   font-weight: 600;
-  padding: 0.15rem 0.4rem;
-  border: 1.5px solid var(--mt-navy);
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--lightgray);
   border-radius: 3px;
   background: transparent;
-  color: var(--mt-navy);
+  color: var(--gray);
   cursor: pointer;
 
-  &:hover,
-  &.is-active {
-    background: var(--mt-yellow);
-    color: var(--mt-navy);
-    box-shadow: -2px 2px 0 var(--mt-navy);
+  &:hover {
+    border-color: var(--gray);
+    color: var(--dark);
+  }
+
+  &.is-active,
+  &.is-active:hover {
+    background: var(--mt-sun);
+    color: var(--mt-ink);
+    border-color: var(--mt-sun);
   }
 }
 
@@ -194,7 +323,7 @@ html[saved-theme="dark"] blockquote {
 }
 
 .mt-weather-badge {
-  color: var(--mt-blue);
+  color: var(--secondary);
   font-weight: 700;
   flex-shrink: 0;
 }
@@ -204,14 +333,14 @@ html[saved-theme="dark"] blockquote {
   font-weight: 700;
 
   &.is-sun {
-    background: var(--mt-yellow);
-    color: var(--mt-navy);
+    background: var(--mt-sun);
+    color: var(--mt-ink);
     padding: 0 2px;
     border-radius: 2px;
   }
 
   &.is-rain {
-    color: var(--mt-blue);
+    color: var(--secondary);
   }
 
   &.is-cloud {
@@ -220,23 +349,21 @@ html[saved-theme="dark"] blockquote {
 }
 
 .mt-weather-link {
-  color: var(--darkgray);
+  color: var(--gray);
   text-decoration: none;
   font-weight: 500;
   line-height: 1.3;
 
   &:hover {
-    color: var(--mt-blue);
+    color: var(--dark);
     text-decoration: underline;
-    text-decoration-color: var(--mt-yellow);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 2px;
+    text-decoration-color: var(--mt-magenta);
   }
 }
 
 .mt-weather-byline {
-  font-size: 0.62rem;
-  opacity: 0.72;
+  font-size: 0.66rem;
+  color: var(--gray);
   margin-top: 0.05rem;
   white-space: nowrap;
   overflow: hidden;
@@ -248,56 +375,6 @@ html[saved-theme="dark"] blockquote {
   margin-top: 0.45rem;
   padding-top: 0.35rem;
   border-top: 1px dashed var(--lightgray);
-  font-size: 0.62rem;
-  opacity: 0.72;
-}
-
-html[saved-theme="dark"] .mt-weather {
-  border-color: #4d8cff;
-  box-shadow: -4px 4px 0 #4d8cff;
-
-  .mt-weather-art,
-  .mt-weather-sub,
-  .mt-weather-badge,
-  .mt-weather-glyph.is-rain {
-    color: #4d8cff;
-  }
-
-  .mt-weather-title {
-    color: #fafcff;
-  }
-
-  .mt-weather-pill {
-    border-color: #4d8cff;
-    color: #e9eef6;
-
-    &:hover,
-    &.is-active {
-      background: var(--mt-yellow);
-      color: var(--mt-navy);
-      border-color: var(--mt-yellow);
-      box-shadow: -2px 2px 0 #4d8cff;
-    }
-  }
-
-  .mt-weather-link:hover {
-    color: var(--mt-yellow);
-  }
-}
-
-// Skip link: hidden until keyboard focus
-.skip-link {
-  position: absolute;
-  left: 0.5rem;
-  top: -100px;
-  z-index: 1000;
-  padding: 0.5rem 0.75rem;
-  background: var(--dark);
-  color: var(--light);
-  border-radius: 4px;
-  text-decoration: none;
-
-  &:focus {
-    top: 0.5rem;
-  }
+  font-size: 0.66rem;
+  color: var(--gray);
 }

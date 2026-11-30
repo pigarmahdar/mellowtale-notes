@@ -16,30 +16,31 @@ configuration:
     fontOrigin: googleFonts
     cdnCaching: true
     typography:
+      title: Bitter
       header: Bitter
-      body: IBM Plex Sans
+      body: Source Sans 3
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#f5faff"
-        lightgray: "#d1dcf0"
-        gray: "#6497ed"
-        darkgray: "#0e182a"
-        dark: "#0f0075"
-        secondary: "#001ff9"
-        tertiary: "#005eff"
-        highlight: rgba(255, 206, 0, 0.22)
-        textHighlight: "#ffce00d9"
+        light: "#F4F7FA"
+        lightgray: "#D1DCF0"
+        gray: "#1147A2"
+        darkgray: "#132749"
+        dark: "#0E182A"
+        secondary: "#005EFD"
+        tertiary: "#D100C2"
+        highlight: "rgba(0, 94, 253, 0.10)"
+        textHighlight: "rgba(253, 205, 0, 0.45)"
       darkMode:
-        light: "#050a1a"
-        lightgray: "#0b1736"
-        gray: "#6497ed"
-        darkgray: "#e9eef6"
-        dark: "#fafcff"
-        secondary: "#4d8cff"
-        tertiary: "#a00070"
-        highlight: rgba(160, 0, 112, 0.16)
-        textHighlight: "#a0007055"
+        light: "#0E182A"
+        lightgray: "#143876"
+        gray: "#A3BEEA"
+        darkgray: "#F4F7FA"
+        dark: "#FAFCFF"
+        secondary: "#05A9FD"
+        tertiary: "#D100C2"
+        highlight: "rgba(5, 169, 253, 0.14)"
+        textHighlight: "rgba(253, 205, 0, 0.30)"
   links:
     markdownLinkResolution: shortest
   contentIndex:
